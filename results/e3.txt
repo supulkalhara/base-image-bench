@@ -1,0 +1,78 @@
+=== musl none
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ------------------
+ 95.64  227.012445          71   3159114    743121 futex
+  2.22    5.281062          64     82331           munmap
+  2.05    4.875252          59     82421           mmap
+  0.07    0.174716          71      2458           mremap
+  0.00    0.009079          56       161           read
+  0.00    0.002413           6       387        70 newfstatat
+  0.00    0.002402          21       110           brk
+  0.00    0.001061           9       117        20 openat
+  0.00    0.000469          33        14           getrandom
+  0.00    0.000377          10        35           getdents64
+  0.00    0.000374          37        10           clone
+  0.00    0.000319           5        55           rt_sigprocmask
+  0.00    0.000313           3        97           close
+  0.00    0.000258           2        87           fstat
+  0.00    0.000239           2        99           fcntl
+  0.00    0.000217          10        20           gettid
+  0.00    0.000210           2        88         1 lseek
+  0.00    0.000190           5        33           sched_yield
+  0.00    0.000147         147         1           execve
+  0.00    0.000107           4        25           mprotect
+  0.00    0.000050           5        10         3 readlinkat
+  0.00    0.000048           0        67           rt_sigaction
+  0.00    0.000037           4         9           prctl
+=== musl jemalloc
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ------------------
+ 71.92    0.086389          91       941       120 futex
+ 11.72    0.014073          84       166           read
+  6.17    0.007417          79        93           madvise
+  6.09    0.007321          53       136           mmap
+  1.44    0.001734           4       387        70 newfstatat
+  0.60    0.000716           5       126        24 openat
+  0.30    0.000361          10        33           sched_yield
+  0.29    0.000348           9        35           getdents64
+  0.21    0.000255           2       102           close
+  0.19    0.000231          23        10           clone
+  0.18    0.000218           2        90           fstat
+  0.16    0.000188           1       102           fcntl
+  0.15    0.000183           8        22           munmap
+  0.14    0.000163           1        88         1 lseek
+  0.13    0.000153           2        55           rt_sigprocmask
+  0.09    0.000103           7        14           getrandom
+  0.08    0.000091           3        28           mprotect
+  0.04    0.000052           2        20           gettid
+  0.03    0.000040           0        67           rt_sigaction
+  0.02    0.000020           1        11        10 ioctl
+  0.01    0.000017           1         9           prctl
+  0.01    0.000013           3         4           clock_gettime
+  0.01    0.000013           1        11         4 readlinkat
+=== glibc none
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ------------------
+ 86.55    0.167652          72      2313       252 futex
+  4.68    0.009062          17       504           mprotect
+  4.06    0.007872          47       165           read
+  1.21    0.002349          35        67           munmap
+  1.18    0.002294           6       381        70 newfstatat
+  0.58    0.001126           9       122        10 openat
+  0.28    0.000546           4       124           mmap
+  0.19    0.000372           2       169           brk
+  0.19    0.000362          13        26           getdents64
+  0.18    0.000347           3       112           close
+  0.17    0.000338           2       114           fstat
+  0.13    0.000258          25        10           clone
+  0.09    0.000174           1        88         1 lseek
+  0.08    0.000162           4        33           sched_yield
+  0.08    0.000152           3        42           rt_sigprocmask
+  0.08    0.000146           2        67           rt_sigaction
+  0.04    0.000079           5        15           getrandom
+  0.04    0.000075           6        11           rseq
+  0.04    0.000070           6        11           set_robust_list
+  0.03    0.000056           2        20           gettid
+  0.02    0.000034           3        10           sched_getaffinity
+  0.02    0.000030           3         9           prctl
+  0.01    0.000023           2        11        10 ioctl

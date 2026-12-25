@@ -1,0 +1,222 @@
+[
+ {
+  "package": "tokenizers",
+  "version": "1.0.0",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": true
+ },
+ {
+  "package": "tiktoken",
+  "version": "0.14.0",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "protobuf",
+  "version": "7.37.1",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": false,
+  "musllinux_aarch64": false,
+  "pure_python": true,
+  "cp314t": false,
+  "abi3": true
+ },
+ {
+  "package": "grpcio",
+  "version": "1.86.1",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": false,
+  "abi3": false
+ },
+ {
+  "package": "orjson",
+  "version": "3.13.0",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": false,
+  "abi3": false
+ },
+ {
+  "package": "pydantic-core",
+  "version": "2.50.5",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "numpy",
+  "version": "2.5.5",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "uvloop",
+  "version": "0.24.0",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "httptools",
+  "version": "0.9.0",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "cryptography",
+  "version": "51.0.1",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": true
+ },
+ {
+  "package": "aiohttp",
+  "version": "3.14.5",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": true,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "regex",
+  "version": "2026.12.19",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "safetensors",
+  "version": "0.8.0",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": false,
+  "abi3": true
+ },
+ {
+  "package": "sentencepiece",
+  "version": "0.2.3",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": false,
+  "musllinux_aarch64": false,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "zstandard",
+  "version": "0.26.0",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": false,
+  "abi3": false
+ },
+ {
+  "package": "msgpack",
+  "version": "1.2.4",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "pyyaml",
+  "version": "6.0.5",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "markupsafe",
+  "version": "3.0.4",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "ujson",
+  "version": "6.1.0",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ },
+ {
+  "package": "xxhash",
+  "version": "4.1.0",
+  "manylinux_x86_64": true,
+  "manylinux_aarch64": true,
+  "musllinux_x86_64": true,
+  "musllinux_aarch64": true,
+  "pure_python": false,
+  "cp314t": true,
+  "abi3": false
+ }
+]

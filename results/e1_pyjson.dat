@@ -1,0 +1,5 @@
+threads glibc glibc_lo glibc_hi glibc_jemalloc glibc_jemalloc_lo glibc_jemalloc_hi glibc_mimalloc glibc_mimalloc_lo glibc_mimalloc_hi musl musl_lo musl_hi musl_jemalloc musl_jemalloc_lo musl_jemalloc_hi musl_mimalloc musl_mimalloc_lo musl_mimalloc_hi musl_mimalloc_secure musl_mimalloc_secure_lo musl_mimalloc_secure_hi
+1 6962.9 134.7 104.7 6660.9 250.3 127.0 6866.3 31.0 184.6 7154.8 289.1 666.1 7527.5 1170.2 973.2 8426.8 510.4 434.6 8209.5 641.1 358.0
+2 6966.7 130.4 135.7 6435.0 310.2 342.0 6999.4 651.6 52.2 7241.3 1790.7 359.4 8263.3 688.1 402.7 8592.1 980.5 90.9 7817.3 510.1 703.2
+4 6800.3 224.6 304.2 6606.4 770.3 274.2 6728.6 128.2 161.2 7416.3 2357.2 142.4 8107.0 662.4 478.7 8233.1 208.4 610.6 7925.6 469.9 312.4
+8 6939.2 216.3 134.5 6376.6 384.9 656.8 7006.2 124.6 8.3 7286.0 2866.5 393.0 8374.7 1452.7 448.9 8487.5 372.7 260.6 8145.8 753.0 400.7

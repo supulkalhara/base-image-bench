@@ -1,0 +1,11 @@
+offered glibc glibc_protobuf_python glibc_ft musl musl_jemalloc musl_ft
+25 23.8 24.5 24.8 23.4 43.0 100.4
+50 14.2 13.5 13.2 19.6 15.6 322.1
+100 17.3 9.0 10.2 1784.1 8.8 12.1
+200 10.8 9.1 8.8 16731.9 9.7 10399.0
+300 8.6 6.5 11.4 nan 56.0 nan
+400 257.8 17.5 9.9 nan 10.8 nan
+600 31.9 498.0 314.1 nan 98.6 nan
+800 13.9 3062.1 3696.2 nan 485.7 nan
+1000 1500.9 nan nan nan 2816.7 nan
+1400 6486.9 nan nan nan nan nan
