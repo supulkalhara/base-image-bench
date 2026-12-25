@@ -21,9 +21,13 @@ def summarise(rows, key="ops_per_s"):
 
 
 def write(name, s):
+    # If there is no data, skip CSV creation and return an empty mapping.
+    if not s:
+        return {}
     with open(R / f"{name}_summary.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(s[0]))
-        w.writeheader(); w.writerows(s)
+        w.writeheader()
+        w.writerows(s)
     # one pgfplots table per workload: threads, then median/min/max per label
     by_w = collections.defaultdict(lambda: collections.defaultdict(dict))
     for r in s:
